@@ -12,7 +12,7 @@
 
 ---
 
-> **🆕 SQLMap Scout v2.1.0:** Multi-format exports now include TXT, JSON, and Markdown, with `--formats` and `--export-all` shortcuts. The dashboard is corrected to report v2.1.0, richer signal tables now include HTTP status and parameter details, and export handling has been expanded for Markdown reports, basename output, and unattended runs.
+> **🆕 SQLMap Scout v2.1.0:** Multi-format exports now include TXT, JSON, and Markdown, with `--formats` and `--export-all` shortcuts. The dashboard is corrected to report v2.1.0, richer signal tables include HTTP status and parameter details, and export handling has been expanded for Markdown reports, basename output, and unattended runs.
 
 > **MIT License:** SQLMap Scout is distributed under the [MIT License](LICENSE). It is provided **“as is,” without warranty of any kind**. Use it only on systems you own or are explicitly authorized to assess.
 
@@ -53,7 +53,7 @@ It can export candidate links or generated SQLMap command suggestions as text, J
 | `--export-all` | Convenience shortcut for TXT, JSON, and Markdown output. |
 | Markdown signal reports | Generates structured target tables, explanations, POST data samples, and suggested SQLMap commands. |
 | Expanded export naming | An `-o` basename produces one file per selected format when `--formats` or `--export-all` is used. |
-| Improved TUI telemetry | Live panels show the crawl count, signal count, filtered count, mode, output path, export formats, HTTP status counts, and recent activity. |
+| Improved TUI telemetry | Live panels show crawl count, signal count, filtered count, mode, output path, export formats, HTTP status counts, and recent activity. |
 | Dynamic endpoint coverage | Recognizes numeric/UUID segments and a broad set of API, application, and routing path patterns. |
 | Static and noise filtering | Filters a large set of assets, archives, source files, media, document, framework, and template extensions. |
 | Form discovery | Identifies named fields for GET and POST forms without submitting the form. |
@@ -82,7 +82,7 @@ The current interface uses a dark SQLMap-inspired palette with red, cyan, amber,
     <td align="center"><strong>SQLMap Scout Rich TUI</strong></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/258c9fb2-dd62-40cb-9b41-f8a0d2d75eef" alt="SQLMap Scout v2.1.0 Rich terminal interface showing telemetry, HTTP statuses, live feed, and verified signal links" width="100%"></td>
+    <td><img src="tui.png" alt="SQLMap Scout v2.1.0 Rich terminal interface showing telemetry, HTTP statuses, live feed, and verified signal links" width="100%"></td>
   </tr>
 </table>
 
@@ -319,7 +319,8 @@ When reporting a bug, include OS, Python version, command with sensitive values 
 ```text
 SqlmapScout/
 ├── README.md             # Project landing page and usage guide
-├── LICENSE               # MIT License
+├─�� LICENSE               # MIT License
+├── tui.png               # SQLMap Scout terminal screenshot
 └── sqlmap_scout.py       # CLI, crawler, TUI, signal export, and rendering
 ```
 
