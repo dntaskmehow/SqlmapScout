@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""
+SQLMap Scout — signal-only URL & form crawler TUI (@dntaskmehow).
+
+Sqlmap-inspired palette (syringe red · dark console · green hits).
+"""
